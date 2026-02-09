@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fertilizer Recommendation Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="dashboard">
+
+        <header class="header">
+            <h1>🌾 Smart Fertilizer Recommendation System</h1>
+            <p>AI-powered guidance for better crop yield</p>
+        </header>
+
+        <div class="content">
+
+            <!-- INPUT CARD -->
+            <div class="card">
+                <h2>🧪 Soil & Crop Details</h2>
+
+                <form id="fertilizerForm">
+
+                    <div class="grid">
+                        <select id="district" required>
+                            <option value="">Select District</option>
+                            <option value="Kolhapur">Kolhapur</option>
+                            <option value="Pune">Pune</option>
+                            <option value="Sangli">Sangli</option>
+                            <option value="Satara">Satara</option>
+                            <option value="Solapur">Solapur</option>
+                        </select>
+
+                        <select id="soil" required>
+                            <option value="">Select Soil Color</option>
+                            <option value="Black">Black</option>
+                            <option value="Dark Brown">Dark Brown</option>
+                            <option value="Medium Brown">Medium Brown</option>
+                            <option value="Light Brown">Light Brown</option>
+                            <option value="Red">Red</option>
+                            <option value="Reddish Brown">Reddish Brown</option>
+                        </select>
+
+                        <select id="crop" required>
+                            <option value="">Select Crop</option>
+                            <option value="Cotton">Cotton</option>
+                            <option value="Ginger">Ginger</option>
+                            <option value="Gram">Gram</option>
+                            <option value="Grapes">Grapes</option>
+                            <option value="Groundnut">Groundnut</option>
+                            <option value="Jowar">Jowar</option>
+                            <option value="Maize">Maize</option>
+                            <option value="Masoor">Masoor</option>
+                            <option value="Moong">Moong</option>
+                            <option value="Rice">Rice</option>
+                            <option value="Soybean">Soybean</option>
+                            <option value="Sugarcane">Sugarcane</option>
+                            <option value="Tur">Tur</option>
+                            <option value="Turmeric">Turmeric</option>
+                            <option value="Urad">Urad</option>
+                            <option value="Wheat">Wheat</option>
+                        </select>
+
+
+                        <input type="number" id="nitrogen" placeholder="Nitrogen (N)" required>
+                        <input type="number" id="phosphorus" placeholder="Phosphorus (P)" required>
+                        <input type="number" id="potassium" placeholder="Potassium (K)" required>
+
+                        <input type="number" step="0.1" id="ph" placeholder="Soil pH" required>
+                        <input type="number" id="rainfall" placeholder="Rainfall (mm)" required>
+                        <input type="number" id="temperature" placeholder="Temperature (°C)" required>
+                    </div>
+
+                    <button type="submit">🌱 Get Recommendation</button>
+                </form>
+            </div>
+
+            <!-- OUTPUT CARD -->
+            <div class="card hidden" id="result">
+                <h2>📊 Recommendation Result</h2>
+
+                <p class="fertilizer">
+                    Recommended Fertilizer:
+                    <span id="fertilizerName"></span>
+                </p>
+
+                <div id="videoSection"></div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+
+</html>
